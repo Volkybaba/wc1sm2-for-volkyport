@@ -1,0 +1,39 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "availability": "paid",
+    "desc": "Wing Commander: The Secret Missions 2 — Crusade (1991, Origin). DOS version running in bundled emulator (no install needed). No game data included.",
+    "desc_md": null,
+    "exp": false,
+    "genres": [
+      "simulation"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Requires your own Wing Commander + Secret Missions 2 game files. After installing the port, copy the game files into wc1sm2dos/ (SM2.EXE at the folder root, the rest in wc1sm2dos/GAMEDAT/). On first launch the launcher applies the copy-protection skip.",
+    "inst_md": null,
+    "min_glibc": "2.38",
+    "porter": [
+      "Volkan"
+    ],
+    "reqs": [],
+    "rtr": false,
+    "runtime": [],
+    "title": "Wing Commander I SM2"
+  },
+  "items": [
+    "Wing Commander I SM2.sh",
+    "wc1sm2dos"
+  ],
+  "items_opt": [],
+  "name": "wc1sm2.zip",
+  "version": 4
+}

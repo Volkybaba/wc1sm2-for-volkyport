@@ -1,0 +1,87 @@
+# Wing Commander 1/2 - DOSBox / DarkOS (RG353V) - v2
+# Menuler fare ile acilir. A = sol tik, sag analog = fare.
+#
+# v2 (2026-11-28): kopya koruma sorusu icin rakamlar eklendi.
+#   Select basili + tus = rakam. Cevabi yaz, Start (Enter) ile onayla.
+#   Yanlis harf icin L2 (Backspace).
+#   Select+D-pad Yukari = 1
+#   Select+D-pad Asagi  = 2
+#   Select+D-pad Sol    = 3
+#   Select+D-pad Sag    = 4
+#   Select+L3    = 5
+#   Select+R3    = 6
+#   Select+Start = 7
+#   Select+L1    = 8
+#   Select+R1    = 9
+#   Select+X     = 0
+#
+# v2'de yer acmak icin kaldirilanlar (ucus sirasinda):
+#   Select+L1 ince fare (mouse_slow) -> artik 8
+#   Select+R1 Alt+O (Secenekler)    -> artik 9
+#   Select+X  G tusu                -> artik 0
+#   Alt+X (cikis sorusu) DURUYOR (Select+R2).
+#   T (hedef), L (kilitle), N (nav haritasi) DURUYOR.
+# NOT: rakam tus adlari (1, 2, ... 0) gptokeyb'de henuz cihazda
+# denenmedi. Calismazsa yedek yol: Amiga SSH ile cevabi yazar.
+
+deadzone_mode = scaled_radial
+deadzone = 8000
+deadzone_scale = 8
+deadzone_delay = 16
+mouse_scale = 4096
+mouse_delay = 16
+mouse_slow_scale = 60
+
+back = esc
+start = enter
+
+a = mouse_left
+b = esc
+x = space
+y = tab
+
+l1 = minus
+r1 = plus
+l2 = backspace
+r2 = w
+l3 = mouse_right
+r3 = mouse_left
+
+up = up
+down = down
+left = left
+right = right
+up = repeat
+down = repeat
+left = repeat
+right = repeat
+
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+
+right_analog_up = mouse_movement_up
+right_analog_down = mouse_movement_down
+right_analog_left = mouse_movement_left
+right_analog_right = mouse_movement_right
+
+a_hk = t
+b_hk = l
+y_hk = n
+
+# Rakamlar (Select basili + tus)
+up_hk = 1
+down_hk = 2
+left_hk = 3
+right_hk = 4
+l3_hk = 5
+r3_hk = 6
+start_hk = 7
+l1_hk = 8
+r1_hk = 9
+x_hk = 0
+
+# Alt+X = cikis sorusu
+r2_hk = x
+r2_hk = add_alt

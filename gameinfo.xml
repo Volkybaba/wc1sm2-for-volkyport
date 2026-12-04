@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Wing Commander I SM2.sh</path>
+    <name>Wing Commander I SM2</name>
+    <image>./wc1sm2dos/wc1sm2.png</image>
+    <desc>Wing Commander: The Secret Missions 2 - Crusade (1991). DOS version running in bundled DOSBox. No game data included.</desc>
+    <releasedate>19910301T000000</releasedate>
+    <developer>Origin</developer>
+    <publisher>Origin</publisher>
+    <genre>Simulation</genre>
+  </game>
+</gameList>

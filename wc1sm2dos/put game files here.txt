@@ -1,0 +1,15 @@
+Put your Wing Commander + Secret Missions 2 game files HERE
+============================================================
+
+Put your own game files in this folder (wc1sm2dos/):
+- SM2.EXE at the folder root (next to dosbox.conf)
+- Everything else in wc1sm2dos/GAMEDAT/ (MODULE.002, CAMP.002,
+  BRIEFING.002, INSTALL.DAT, TRANS2.EXE, ...)
+
+The launcher runs SM2.EXE directly in DOSBox.
+
+On first launch the launcher applies, once only:
+- the copy-protection skip (SM2.EXE patch, original kept as .orig)
+
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.
