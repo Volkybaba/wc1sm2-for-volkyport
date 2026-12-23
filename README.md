@@ -2,6 +2,8 @@
 
 # Wing Commander I SM2
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander: The Secret Missions 2 — Crusade (1991) — DOS surumu, pakete dahil DOSBox ile calisir,
